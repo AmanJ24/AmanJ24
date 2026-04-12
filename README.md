@@ -1,8 +1,4 @@
 ```markdown
-<div align="center">
-
-```
-```
 ██████╗ ██╗  ██╗ ██████╗ ███████╗███╗   ██╗██╗██╗  ██╗
 ██╔══██╗██║  ██║██╔═══██╗██╔════╝████╗  ██║██║╚██╗██╔╝
 ██████╔╝███████║██║   ██║█████╗  ██╔██╗ ██║██║ ╚███╔╝ 
@@ -74,15 +70,15 @@ Status : ███████████████░░░░░  75% — A
 
 ---
 
-### 🎣 [PhishGuard](https://github.com/AmanJ24/phishguard) — Red Team Phishing Simulator
+### 🎣 PhishGuard — Red Team Phishing Simulator
 
 > Enterprise-grade phishing simulation platform with multi-tenancy, RBAC, and risk scoring
 
 ```
-Stack  : Next.js 14 • GoPhish backend • MongoDB • Prisma
+Stack  : Next.js 14 • MongoDB • Prisma
 Features: Multi-tenant isolation • RBAC • Gamified analytics
 Security: Risk scoring engine • PDF report generation
-Deploy : Docker Compose • Awaiting client approval for scaling
+Deploy : Docker Compose
 Status : ██████████████░░░░░░  70% — Controlled Testing
 ```
 `#red-team` `#social-engineering` `#phishing-simulation` `#docker`
@@ -136,11 +132,9 @@ Status : ██████████████░░░░░░  70% — C
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmanJ24&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41)
+![AmanJ24's GitHub stats](https://git-hub-stats-card-generator.vercel.app/api/svg?username=AmanJ24&theme=dark&chart=bars)
 
-![Streak](https://nirzak-streak-stats.vercel.app/?user=AmanJ24&theme=dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=ff6e40&currStreakLabel=00ff41&sideLabels=c9d1d9&dates=8b949e)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmanJ24&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&layout=compact)
+[![GitHub Streak](https://streak-stats.demolab.com?user=AmanJ24&theme=dark)](https://git.io/streak-stats))
 
 </div>
 
