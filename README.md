@@ -191,9 +191,9 @@ Every tile is one day. The brighter the tile, the more I did. These images are r
 
 <!--months-->
 
-| Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Jan |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 17 | 8 | 17 | 26 | 12 | 30 | 4 | 1 | 152 | 63 | 135 | 337 |
+| 8 | 17 | 26 | 12 | 30 | 4 | 1 | 152 | 63 | 135 | 344 | 6 |
 
 In the last 12 months, public commits: **129**. Pull requests opened: **3**. Public repos of my own: **9**.
 
